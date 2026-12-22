@@ -17,7 +17,7 @@ My journey:
 3. Ph.D in Algorithms, Combinatorics, and Optimization from Carnegie Mellon University's Tepper School of Business (2020-2025)
    - Researched models and methods for solving discrete optimization problems. I was advised by the amazing [Willem-Jan van Hoeve](https://www.cmu.edu/tepper/faculty-and-research/faculty-by-area/profiles/van-hoeve-willem-jan.html).
    - Supported by the NSF Graduate Research Fellowship Program
-4. Quantiative Developer for Marshall Wace Asset Management (2017-2020)
+4. Quantitative Developer for Marshall Wace Asset Management (2017-2020)
    - Built a treasury optimization system and improved the automated trading system.
 5. B.S. in Applied Mathematics and Statistics from Johns Hopkins University (2014-2017)
    - Solved umpire crew scheduling problems for Minor League Baseball.
