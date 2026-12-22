@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anthony Karahalios</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: #222;
+      background-color: #fff;
+      line-height: 1.55;
+      font-size: 15px;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 820px;
+      margin: 40px auto;
+      padding: 0 24px;
+    }
+    a {
+      color: #1772d0;
+      text-decoration: none;
+    }
+    a:hover {
+      color: #f09228;
+      text-decoration: underline;
+    }
+    /* Header & Bio */
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+      margin-bottom: 32px;
+    }
+    .header-text {
+      flex: 1;
+    }
+    h1 {
+      font-size: 32px;
+      font-weight: 500;
+      margin: 0 0 12px 0;
+      text-align: center;
+    }
+    .links {
+      text-align: center;
+      margin-top: 16px;
+      font-size: 15px;
+    }
+    .profile-pic {
+      width: 210px;
+      height: 210px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+    /* Sections */
+    h2 {
+      font-size: 22px;
+      font-weight: 500;
+      margin: 32px 0 12px 0;
+      padding-bottom: 4px;
+      border-bottom: 1px solid #eee;
+    }
+    h3 {
+      font-size: 16px;
+      font-weight: 600;
+      color: #444;
+      margin: 20px 0 8px 0;
+    }
+    /* Publications */
+    .paper {
+      margin-bottom: 16px;
+    }
+    .paper-title {
+      font-weight: 600;
+      color: #1772d0;
+    }
+    .paper-venue {
+      font-style: italic;
+    }
+    .award {
+      color: #b45309;
+      font-weight: 500;
+    }
+    /* Lists */
+    ul {
+      padding-left: 20px;
+      margin: 8px 0;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    .footer {
+      margin-top: 48px;
+      padding-top: 16px;
+      border-top: 1px solid #eee;
+      font-size: 12px;
+      color: #777;
+      text-align: right;
+    }
+    @media (max-width: 650px) {
+      .header {
+        flex-direction: column-reverse;
+        text-align: center;
+      }
+      .profile-pic {
+        width: 170px;
+        height: 170px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- BIO & PHOTO -->
+    <div class="header">
+      <div class="header-text">
+        <h1>Anthony Karahalios</h1>
+        <p>
+          I am an Assistant Professor in the Operations Research Department at the
+          <a href="https://nps.edu/">Naval Postgraduate School</a> in Monterey, CA.
+          I enjoy researching optimization methodologies, teaching optimization courses,
+          and writing software that uses optimization to solve real-world problems.
+        </p>
+        <p>
+          Previously, I worked as a MIP Engineer at Optilogic (2025–2026) and earned my Ph.D. in
+          Algorithms, Combinatorics, and Optimization from Carnegie Mellon University’s Tepper School
+          of Business (2020–2025), advised by
+          <a href="https://www.cmu.edu/tepper/faculty-and-research/faculty-by-area/profiles/van-hoeve-willem-jan.html">Willem-Jan van Hoeve</a>
+          and supported by the NSF Graduate Research Fellowship Program. Before graduate school, I was
+          a Quantitative Developer at Marshall Wace Asset Management (2017–2020) and earned my B.S. in
+          Applied Mathematics and Statistics from Johns Hopkins University (2014–2017).
+        </p>
+        <div class="links">
+          <a href="/files/CV.pdf">CV</a> &nbsp;/&nbsp;
+          <a href="https://github.com/amkarahalios">GitHub</a> &nbsp;/&nbsp;
+          <a href="#research">Research</a> &nbsp;/&nbsp;
+          <a href="#journey">Experience</a>
+        </div>
+      </div>
+      <!-- Check /images/ in your repo to verify the exact headshot filename -->
+      <img src="/images/profile.png" alt="Anthony Karahalios" class="profile-pic">
+    </div>
+
+    <!-- RESEARCH -->
+    <h2 id="research">Research</h2>
+
+    <h3>Arc-Flow Formulations and Exact Methods</h3>
+
+    <div class="paper">
+      <a class="paper-title" href="https://www.andrew.cmu.edu/user/vanhoeve/papers/column_elimination.pdf">Column Elimination: An Iterative Approach to Solving Arc Flow Formulations</a><br>
+      <strong>Anthony Karahalios</strong>, Willem-Jan van Hoeve<br>
+      <span class="paper-venue">Operations Research</span>, 2026 &nbsp;/&nbsp;
+      <a href="https://www.andrew.cmu.edu/user/vanhoeve/papers/column_elimination.pdf">Paper</a> &nbsp;/&nbsp;
+      <a href="https://kilthub.cmu.edu/articles/thesis/Column_Elimination_Iterative_Refinement_for_Solving_Arc_Flow_Formulations/29414666">Dissertation</a><br>
+      <span class="award">Finalist, TSL Best Student Paper Award (2025) &bull; Gerald L. Thompson Doctoral Dissertation Award in Management Science (2025)</span>
+    </div>
+
+    <div class="paper">
+      <a class="paper-title" href="https://par.nsf.gov/servlets/purl/10560260">Column Elimination For Capacitated Vehicle Routing Problems</a><br>
+      <strong>Anthony Karahalios</strong>, Willem-Jan van Hoeve<br>
+      <span class="paper-venue">CPAIOR Conference Proceedings</span>, 2023 &nbsp;/&nbsp;
+      <a href="https://par.nsf.gov/servlets/purl/10560260">Paper</a><br>
+      <span class="award">Best Student Paper Award, CPAIOR 2023</span>
+    </div>
+
+    <h3>Computation</h3>
+
+    <div class="paper">
+      <a class="paper-title" href="https://www.andrew.cmu.edu/user/gc0v/webpub/A_Dyadic_Linear_Programming_Solver.pdf">Computing a Nonnegative Dyadic Solution to a System of Linear Equations</a><br>
+      <strong>Anthony Karahalios</strong>, Gerard Cornuejols, Vrishabh Patil<br>
+      <span class="paper-venue">Mathematical Programming Computation</span>, To appear (2026) &nbsp;/&nbsp;
+      <a href="https://www.andrew.cmu.edu/user/gc0v/webpub/A_Dyadic_Linear_Programming_Solver.pdf">Paper</a><br>
+      First implementation of a dyadic linear programming solver.
+    </div>
+
+    <div class="paper">
+      <a class="paper-title" href="https://arxiv.org/pdf/2401.12463">A Quantum-Inspired Bilevel Optimization Algorithm for the First Responder Network Design Problem</a><br>
+      <strong>Anthony Karahalios</strong>, Sridhar Tayur, Ananth Tenneti, Amirreza Pashapour, Sibel Salman, Baris Yildiz<br>
+      <span class="paper-venue">INFORMS Journal on Computing</span>, 2025 &nbsp;/&nbsp;
+      <a href="https://arxiv.org/pdf/2401.12463">Paper</a>
+    </div>
+
+    <div class="paper">
+      <a class="paper-title" href="https://par.nsf.gov/servlets/purl/10357179">From cliques to colorings and back again</a><br>
+      <strong>Anthony Karahalios</strong>, Marijn Heule, Willem-Jan van Hoeve<br>
+      <span class="paper-venue">Constraint Programming (CP) Conference Proceedings</span>, 2022 &nbsp;/&nbsp;
+      <a href="https://par.nsf.gov/servlets/purl/10357179">Paper</a><br>
+      Develops a state-of-the-art SAT solver for the vertex coloring problem.
+    </div>
+
+    <h3>Algorithm Portfolios</h3>
+
+    <div class="paper">
+      <a class="paper-title" href="https://par.nsf.gov/servlets/purl/10357176">Variable ordering for decision diagrams: A portfolio approach</a><br>
+      <strong>Anthony Karahalios</strong>, Willem-Jan van Hoeve<br>
+      <span class="paper-venue">Constraints</span>, 2022 &nbsp;/&nbsp;
+      <a href="https://par.nsf.gov/servlets/purl/10357176">Paper</a><br>
+      Allocates limited runtime across multiple heuristics with unknown performance.
+    </div>
+
+    <!-- JOURNEY -->
+    <h2 id="journey">Experience &amp; Education</h2>
+    <ul>
+      <li><strong>Assistant Professor</strong>, Operations Research Department, Naval Postgraduate School (2026–Present)</li>
+      <li><strong>MIP Engineer</strong>, Optilogic (2025–2026) — Solving MIPs for supply chain design problems.</li>
+      <li><strong>Ph.D. in Algorithms, Combinatorics, and Optimization</strong>, Carnegie Mellon University, Tepper School of Business (2020–2025)</li>
+      <li><strong>Quantitative Developer</strong>, Marshall Wace Asset Management (2017–2020) — Built a treasury optimization system and improved automated trading systems.</li>
+      <li><strong>B.S. in Applied Mathematics and Statistics</strong>, Johns Hopkins University (2014–2017) — Solved umpire crew scheduling problems for Minor League Baseball.</li>
+    </ul>
+
+    <!-- FUN THINGS -->
+    <h2>Beyond Research</h2>
+    <ul>
+      <li>Won a 3.5+ Pickleball Tournament with Daniel Yamin, two Chess Tournaments near Pittsburgh, and recently completed my first Triathlon.</li>
+      <li>Former president of the CMU INFORMS Student Chapter, former chair of the YinzOR Conference, and former president of the Hopkins Undergraduate Society of Applied Mathematics.</li>
+      <li>Former freelance optimization consultant on Upwork (nurse staffing, youth basketball scheduling, construction planning), high school math tutor, and host of the <em>Optimizing You</em> podcast.</li>
+    </ul>
+
+    <div class="footer">
+      Template inspired by <a href="https://jonbarron.info/">Jon Barron</a>.
+    </div>
+
+  </div>
+</body>
+</html>
