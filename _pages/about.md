@@ -28,7 +28,7 @@ My research:
       - Gerald L. Thompson Doctoral Dissertation Award in Management Science (2025).
    - [Column Elimination: An Iterative Approach to Solving Arc Flow Formulations](https://www.andrew.cmu.edu/user/vanhoeve/papers/column_elimination.pdf)
       - With Willem-Jan van Hoeve.
-      - Minor Revision at Operations Research.
+      - Published in Operations Research (2026).
       - Finalist for the TSL Best Student Paper Award (2025).
    - [Column Elimination For Capacitated Vehicle Routing Problems](https://par.nsf.gov/servlets/purl/10560260)
       - With Willem-Jan van Hoeve.
@@ -41,7 +41,9 @@ My research:
    - [A Quantum-Inspired Bilevel Optimization Algorithm for the First Responder Network Design Problem](https://arxiv.org/pdf/2401.12463) is a quantum approach to solving a network design problem.
       - With Sridhar Tayur, Ananth Tenneti, Amirreza Pashapour, Sibel Salman, and Baris Yildiz.
       - Published in INFORMS Journal on Computing (2025).
-   - Work-in-progress "Computing a Nonnegative Dyadic Solution to a System of Linear Equations" is the first implementation of a dyadic linear programming solver.
+   - [Computing a Nonnegative Dyadic Solution to a System of Linear Equations](https://www.andrew.cmu.edu/user/gc0v/webpub/A_Dyadic_Linear_Programming_Solver.pdf) is the first implementation of a dyadic linear programming solver.
+      - With Gerard Cornuejols and Vrishabh Patil.
+      - To appear in Math Programming Computation (2026).
 3. Algorithm Portfolios.
    - [Variable ordering for decision diagrams: A portfolio approach](https://par.nsf.gov/servlets/purl/10357176) tries to allocate limited runtime to several heuristics with unknown performance.
       - With Willem-Jan van Hoeve.
