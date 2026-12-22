@@ -24,26 +24,25 @@ My journey:
 
 My research:
 1. Arc-Flow Formulations and Exact Methods.
-   - My [dissertation](https://kilthub.cmu.edu/articles/thesis/Column_Elimination_Iterative_Refinement_for_Solving_Arc_Flow_Formulations/29414666) focused on developing a new exact method that computes dual bounds for large-scale discrete optimization problems with a particular form. [slides](https://amkarahalios.github.io/files/Karahalios-Dissertation-Defense-2025.pptx).
-      - Gerald L. Thompson Doctoral Dissertation Award in Management Science (2025).
    - [Column Elimination: An Iterative Approach to Solving Arc Flow Formulations](https://www.andrew.cmu.edu/user/vanhoeve/papers/column_elimination.pdf)
       - With Willem-Jan van Hoeve.
       - Published in Operations Research (2026).
       - Finalist for the TSL Best Student Paper Award (2025).
+      - Gerald L. Thompson Doctoral Dissertation Award in Management Science (2025). [Dissertation](https://kilthub.cmu.edu/articles/thesis/Column_Elimination_Iterative_Refinement_for_Solving_Arc_Flow_Formulations/29414666).
    - [Column Elimination For Capacitated Vehicle Routing Problems](https://par.nsf.gov/servlets/purl/10560260)
       - With Willem-Jan van Hoeve.
       - Published in CPAIOR conference proceedings (2023).
       - Best Student Paper at CPAIOR.
 2. Computation.
-   - [From cliques to colorings and back again](https://par.nsf.gov/servlets/purl/10357179) develops a state-of-the-art SAT solver for the vertex coloring problem.
-      - With Marijn Heule and Willem-Jan van Hoeve.
-      - Published in Constraint Programming conference proceedings (2022).
-   - [A Quantum-Inspired Bilevel Optimization Algorithm for the First Responder Network Design Problem](https://arxiv.org/pdf/2401.12463) is a quantum approach to solving a network design problem.
-      - With Sridhar Tayur, Ananth Tenneti, Amirreza Pashapour, Sibel Salman, and Baris Yildiz.
-      - Published in INFORMS Journal on Computing (2025).
    - [Computing a Nonnegative Dyadic Solution to a System of Linear Equations](https://www.andrew.cmu.edu/user/gc0v/webpub/A_Dyadic_Linear_Programming_Solver.pdf) is the first implementation of a dyadic linear programming solver.
       - With Gerard Cornuejols and Vrishabh Patil.
       - To appear in Math Programming Computation (2026).
+   - [A Quantum-Inspired Bilevel Optimization Algorithm for the First Responder Network Design Problem](https://arxiv.org/pdf/2401.12463) is a quantum approach to solving a network design problem.
+      - With Sridhar Tayur, Ananth Tenneti, Amirreza Pashapour, Sibel Salman, and Baris Yildiz.
+      - Published in INFORMS Journal on Computing (2025).
+   - [From cliques to colorings and back again](https://par.nsf.gov/servlets/purl/10357179) develops a state-of-the-art SAT solver for the vertex coloring problem.
+      - With Marijn Heule and Willem-Jan van Hoeve.
+      - Published in Constraint Programming conference proceedings (2022).
 3. Algorithm Portfolios.
    - [Variable ordering for decision diagrams: A portfolio approach](https://par.nsf.gov/servlets/purl/10357176) tries to allocate limited runtime to several heuristics with unknown performance.
       - With Willem-Jan van Hoeve.
